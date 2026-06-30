@@ -20,60 +20,10 @@
   font-size: var(--counter-size);
 }
 
-.counter-buttons{
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 30px;
-}
-
-.decrease-button,
-.reset-button,
-.increase-button{
-  font-size: var(--button-font-size);
-  background-color: var(--button-back-color);
-  letter-spacing: 7px;
-
-  border: 3px solid black;
-  border-radius: 5px;
-
-  padding: 5px 15px;
-
-  transition: background-color 300ms ease, color 300ms ease;
-
-  cursor: pointer;
-}
-
-.decrease-button:hover,
-.reset-button:hover,
-.increase-button:hover{
-  background-color: var(--button-back-color-hover);
-  color: var(--button-color-hover);
-}
-
-.positive-number{
-  color: green;
-}
-
-.negative-number{
-  color: red;
-}
-
-.neutral-number{
-  color: black;
-}
-
 :root{
   --default-text-color: black;
 
   --page-title-size: clamp(3rem, 5vw, 4rem);
 
   --counter-size: clamp(3rem, 5vw, 4rem);
-
-  --button-font-size: clamp(2rem, 5vw, 3rem);
-  --button-back-color: rgb(228, 228, 228);
-  --button-color-hover: white;
-  --button-back-color-hover: black;
 }

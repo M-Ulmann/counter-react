@@ -1,19 +1,20 @@
 import { useState } from 'react';
 import './Counter.css'
+import { InteractiveButtons } from './InteractiveButtons';
 
 export function Counter(){
 
   const [count, setCount] = useState(0);
 
-  function Add(){
+  function add(){
     setCount(count + 1);
   }
 
-  function Subtract(){
+  function subtract(){
     setCount(count - 1);
   }
 
-  function Reset(){
+  function reset(){
     setCount(0);
   }
 
@@ -32,15 +33,7 @@ export function Counter(){
         {count}
       </p>
 
-      <div className='counter-buttons'>
-
-        <button onClick={Subtract} className='decrease-button'>decrease</button>
-
-        <button onClick={Reset} className='reset-button'>reset</button>
-
-        <button onClick={Add} className='increase-button'>increase</button>
-
-      </div>
+      <InteractiveButtons add={add} subtract={subtract} reset={reset}/>
 
     </div>
   );
