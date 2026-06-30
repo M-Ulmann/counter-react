@@ -1,12 +1,12 @@
 import './InteractiveButtons.css'
 
-interface InteractiveButtons{
+interface InteractiveButtonsProps{
   add: () => void;
   subtract: () => void;
   reset: () => void;
 }
 
-export function InteractiveButtons({add, subtract, reset}){
+export function InteractiveButtons({add, subtract, reset}: InteractiveButtonsProps){
   return(
     <div className='counter-buttons'>
 
