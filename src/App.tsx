@@ -1,10 +1,11 @@
 import './App.css'
+import { Counter } from './pages/counter'
 
 function App() {
 
   return (
     <>
-      <p>ahoj svet</p>
+      <Counter/>
     </>
   )
 }
