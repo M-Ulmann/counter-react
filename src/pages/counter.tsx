@@ -14,7 +14,7 @@ export function Counter(){
 
         <button className='reset-button'>reset</button>
 
-        <button className=''>increase</button>
+        <button className='increase-button'>increase</button>
 
       </div>
 
