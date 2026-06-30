@@ -53,6 +53,18 @@
   color: var(--button-color-hover);
 }
 
+.positive-number{
+  color: green;
+}
+
+.negative-number{
+  color: red;
+}
+
+.neutral-number{
+  color: black;
+}
+
 :root{
   --default-text-color: black;
 
